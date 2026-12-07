@@ -1,0 +1,9 @@
+{
+  "name": "frontend",
+  "version": "1.0.0",
+  "scripts": {
+    "lint": "node --check src/app.js",
+    "test": "node --test",
+    "build": "rm -rf dist && mkdir dist && cp src/* dist/"
+  }
+}
